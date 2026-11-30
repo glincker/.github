@@ -1,31 +1,15 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-30",
  "count": 33,
- "stars": 4007,
+ "stars": 4054,
  "top": {
   "name": "thesvg",
-  "stars": 3045
+  "stars": 3069
  },
  "repos": {
-  ".github": {
-   "stars": 1,
-   "lang": ""
-  },
-  "thesvg": {
-   "stars": 3045,
-   "lang": "TypeScript"
-  },
   "levelrail": {
-   "stars": 239,
+   "stars": 245,
    "lang": "Go"
-  },
-  "sslx": {
-   "stars": 157,
-   "lang": "Rust"
-  },
-  "featuredrop": {
-   "stars": 14,
-   "lang": "TypeScript"
   },
   "scoop-bucket": {
    "stars": 0,
@@ -35,25 +19,41 @@
    "stars": 1,
    "lang": "Ruby"
   },
-  "gitincognitor": {
-   "stars": 0,
-   "lang": "Go"
-  },
   "theauth-go": {
-   "stars": 14,
+   "stars": 15,
    "lang": "Go"
   },
-  "stacklit": {
-   "stars": 132,
-   "lang": "HTML"
-  },
-  "theauth": {
-   "stars": 24,
+  "thesvg": {
+   "stars": 3069,
    "lang": "TypeScript"
   },
   "terraform-provider-levelrail": {
    "stars": 1,
    "lang": "Go"
+  },
+  ".github": {
+   "stars": 1,
+   "lang": "JavaScript"
+  },
+  "sslx": {
+   "stars": 163,
+   "lang": "Rust"
+  },
+  "featuredrop": {
+   "stars": 14,
+   "lang": "TypeScript"
+  },
+  "gitincognitor": {
+   "stars": 1,
+   "lang": "Go"
+  },
+  "stacklit": {
+   "stars": 133,
+   "lang": "HTML"
+  },
+  "theauth": {
+   "stars": 24,
+   "lang": "TypeScript"
   },
   "deploy-action": {
    "stars": 1,
@@ -80,7 +80,7 @@
    "lang": "Python"
   },
   "awesome-selfhosted-ai": {
-   "stars": 137,
+   "stars": 144,
    "lang": "JavaScript"
   },
   "glinui": {
@@ -96,7 +96,7 @@
    "lang": "Shell"
   },
   "ableton-skills": {
-   "stars": 55,
+   "stars": 56,
    "lang": ""
   },
   "homebrew-thesvg": {
