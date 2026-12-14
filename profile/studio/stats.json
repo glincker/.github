@@ -1,15 +1,19 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "count": 33,
- "stars": 4190,
+ "stars": 4476,
  "top": {
   "name": "thesvg",
-  "stars": 3122
+  "stars": 3189
  },
  "repos": {
-  "terraform-provider-levelrail": {
-   "stars": 1,
+  "levelrail": {
+   "stars": 434,
    "lang": "Go"
+  },
+  "awesome-selfhosted-ai": {
+   "stars": 234,
+   "lang": "JavaScript"
   },
   "scoop-bucket": {
    "stars": 0,
@@ -19,21 +23,21 @@
    "stars": 1,
    "lang": "Ruby"
   },
-  "levelrail": {
-   "stars": 312,
-   "lang": "Go"
+  "theauth": {
+   "stars": 25,
+   "lang": "TypeScript"
   },
   "theauth-go": {
-   "stars": 17,
+   "stars": 19,
    "lang": "Go"
   },
   "thesvg": {
-   "stars": 3122,
+   "stars": 3189,
    "lang": "TypeScript"
   },
-  "theauth": {
-   "stars": 24,
-   "lang": "TypeScript"
+  "terraform-provider-levelrail": {
+   "stars": 1,
+   "lang": "Go"
   },
   "sslx": {
    "stars": 164,
@@ -41,6 +45,10 @@
   },
   "featuredrop": {
    "stars": 14,
+   "lang": "TypeScript"
+  },
+  "glinui": {
+   "stars": 47,
    "lang": "TypeScript"
   },
   "glin-profanity": {
@@ -56,7 +64,7 @@
    "lang": "Go"
   },
   "stacklit": {
-   "stars": 135,
+   "stars": 138,
    "lang": "HTML"
   },
   "deploy-action": {
@@ -79,14 +87,6 @@
    "stars": 1,
    "lang": "Python"
   },
-  "awesome-selfhosted-ai": {
-   "stars": 152,
-   "lang": "JavaScript"
-  },
-  "glinui": {
-   "stars": 44,
-   "lang": "TypeScript"
-  },
   "docs": {
    "stars": 0,
    "lang": "MDX"
@@ -96,7 +96,7 @@
    "lang": "Shell"
   },
   "ableton-skills": {
-   "stars": 57,
+   "stars": 62,
    "lang": ""
   },
   "homebrew-thesvg": {
@@ -108,7 +108,7 @@
    "lang": ""
   },
   "geokit": {
-   "stars": 18,
+   "stars": 19,
    "lang": "TypeScript"
   },
   "geo-audit-action": {
